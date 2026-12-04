@@ -132,6 +132,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script>fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/adaptetiquette.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/adaptetiquette.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});</script>
 </head>
 <body>
 
